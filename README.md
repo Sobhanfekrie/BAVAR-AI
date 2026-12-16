@@ -2,6 +2,11 @@
   <img src="assets/branding/bavar-mark.svg" alt="Bavar AI" width="88" height="88">
 </p>
 
+<p align="center">
+  <a href="./README.md"><img alt="English" src="https://img.shields.io/badge/Lang-English-4f46e5?style=for-the-badge"></a>
+  <a href="./README.fa.md"><img alt="Persian" src="https://img.shields.io/badge/زبان-فارسی-c41e3a?style=for-the-badge"></a>
+</p>
+
 <h1 align="center">Bavar AI</h1>
 
 <p align="center">
@@ -10,14 +15,14 @@
 
 <p align="center">
   <a href="https://bavarai.sobhanfekrie.ir"><img alt="Website" src="https://img.shields.io/badge/Website-bavarai.sobhanfekrie.ir-4f46e5?style=for-the-badge"></a>
-  <a href="https://bavarai.sobhanfekrie.ir/apps.html"><img alt="Desktop Apps" src="https://img.shields.io/badge/Apps-Download-0ea5e9?style=for-the-badge"></a>
+  <a href="https://bavarai.sobhanfekrie.ir/app.html"><img alt="Desktop Apps" src="https://img.shields.io/badge/Apps-Download-0ea5e9?style=for-the-badge"></a>
   <img alt="Source" src="https://img.shields.io/badge/Source-Closed--Source-111827?style=for-the-badge">
   <img alt="Developer" src="https://img.shields.io/badge/Developer-Sobhan%20Fekrie-7c3aed?style=for-the-badge">
 </p>
 
 <p align="center">
   <a href="https://bavarai.sobhanfekrie.ir">Web Platform</a> ·
-  <a href="https://bavarai.sobhanfekrie.ir/apps.html">Desktop &amp; Mobile Apps</a> ·
+  <a href="https://bavarai.sobhanfekrie.ir/app.html">Desktop &amp; Mobile Apps</a> ·
   <a href="https://t.me/Bavarai">Telegram</a> ·
   <a href="./SECURITY.md">Security</a> ·
   <a href="./ROADMAP.md">Roadmap</a>
@@ -48,7 +53,7 @@ This GitHub repository is the **official public home** for:
 | Resource | URL |
 |----------|-----|
 | Official website | [https://bavarai.sobhanfekrie.ir](https://bavarai.sobhanfekrie.ir) |
-| Apps / desktop download page | [https://bavarai.sobhanfekrie.ir/apps.html](https://bavarai.sobhanfekrie.ir/apps.html) |
+| Apps / desktop download page | [https://bavarai.sobhanfekrie.ir/app.html](https://bavarai.sobhanfekrie.ir/app.html) |
 | Developers workspace | [https://bavarai.sobhanfekrie.ir/developers](https://bavarai.sobhanfekrie.ir/developers) |
 | Shop | [https://bavarai.sobhanfekrie.ir/shop](https://bavarai.sobhanfekrie.ir/shop) |
 | Developer website | [https://sobhanfekrie.ir](https://sobhanfekrie.ir) |
@@ -94,7 +99,7 @@ Bavar AI is expanding beyond the browser.
 - **Android** packages are distributed via the official download flow
 
 **Official apps page:**  
-[https://bavarai.sobhanfekrie.ir/apps.html](https://bavarai.sobhanfekrie.ir/apps.html)
+[https://bavarai.sobhanfekrie.ir/app.html](https://bavarai.sobhanfekrie.ir/app.html)
 
 Only install packages that come from the **official Bavar domain**.
 
@@ -161,7 +166,7 @@ See **[ROADMAP.md](./ROADMAP.md)** for:
 ## Release history
 
 - Product-oriented notes: **[CHANGELOG.md](./CHANGELOG.md)**
-- Binary releases (when published): GitHub **Releases** tab and/or the [apps page](https://bavarai.sobhanfekrie.ir/apps.html)
+- Binary releases (when published): GitHub **Releases** tab and/or the [apps page](https://bavarai.sobhanfekrie.ir/app.html)
 
 Versioning aims to follow practical product versioning. This repository may host release *artifacts* and notes — not application source.
 
@@ -180,7 +185,7 @@ Bavar AI may offer free and paid experiences depending on the current plan struc
 ### Where can I download the desktop application?
 
 Use the official apps page:  
-[https://bavarai.sobhanfekrie.ir/apps.html](https://bavarai.sobhanfekrie.ir/apps.html)
+[https://bavarai.sobhanfekrie.ir/app.html](https://bavarai.sobhanfekrie.ir/app.html)
 
 ### How can I report bugs?
 
