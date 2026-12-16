@@ -1,23 +1,338 @@
-Copyright (c) Sobhan Fekrie. All Rights Reserved.
+# Bavar AI Proprietary License (BAPL)
+## Version 1.0 — December 2026
 
-PROPRIETARY SOFTWARE NOTICE
+**Copyright © 2026 Sobhan Fekrie. All Rights Reserved.**
 
-Bavar AI, including but not limited to its web platform, desktop applications,
-backend services, APIs, models routing logic, branding assets owned by the
-project, documentation structure specific to this product, and related
-proprietary materials, is closed-source software.
+**Project:** Bavar AI  
+**Official Website:** https://bavarai.sobhanfekrie.ir  
+**Official Repository:** https://github.com/Sobhanfekrie/BAVAR-AI  
+**License Type:** Proprietary / Closed-Source / All Rights Reserved
 
-No license is granted to copy, modify, merge, publish, distribute, sublicense,
-sell, reverse engineer, or create derivative works of the proprietary source
-code, binaries, or internal infrastructure of Bavar AI without prior explicit
-written permission from the rights holder.
+---
 
-This public GitHub repository is provided for product information,
-documentation, community feedback, and release announcements only.
-It does not constitute an open-source release of Bavar AI.
+# PART I — ENGLISH VERSION
 
-Third-party libraries, fonts, trademarks, and brand names remain the property
-of their respective owners and are not claimed by this notice.
+## 1. Ownership and Intellectual Property
 
-For licensing inquiries, contact the developer through official support channels
-listed in the project README.
+Bavar AI is an independently developed proprietary software platform created and maintained by Sobhan Fekrie.
+
+Unless explicitly identified as third-party material, all original components of Bavar AI are protected by applicable copyright, intellectual property, and other relevant laws.
+
+Protected materials include, but are not limited to:
+
+- Application source code and backend implementation.
+- Frontend source code and user interface components.
+- Software architecture and proprietary implementation methods.
+- Original designs, layouts, graphics, and visual elements.
+- Product branding, logos, names, and identity materials.
+- Original documentation and technical materials.
+- Proprietary algorithms, workflows, and application logic.
+- Desktop and mobile application implementations.
+- Original database structures and application-specific configurations.
+- Original website components and software-related assets.
+
+The absence of a copyright notice on an individual file does not constitute permission to use, reproduce, distribute, or modify that file.
+
+## 2. Closed-Source Status
+
+Bavar AI is strictly a CLOSED-SOURCE project.
+
+Public availability of this GitHub repository does not mean that Bavar AI is open-source software.
+
+This repository exists for public documentation, announcements, version information, release distribution, issue tracking, and community communication.
+
+Public access to this repository does not grant access rights to the private source code, internal systems, development infrastructure, or proprietary implementation of Bavar AI.
+
+No open-source license is granted or implied.
+
+## 3. Prohibited Activities
+
+Without prior explicit written authorization from the copyright holder, you are NOT permitted to:
+
+1. Copy, reproduce, or redistribute proprietary Bavar AI software or its protected components.
+2. Publish, sell, sublicense, or commercially distribute unauthorized copies.
+3. Modify, adapt, translate, or create derivative works based on protected proprietary materials.
+4. Reverse engineer, decompile, or disassemble proprietary application binaries, except where such restrictions are prohibited by applicable law.
+5. Extract, reuse, or reproduce proprietary source code, designs, assets, or internal implementation.
+6. Rebrand, rename, or present Bavar AI or its protected components as another product.
+7. Use Bavar AI branding, trademarks, logos, or identity materials in a misleading or unauthorized manner.
+8. Remove or alter copyright notices, ownership statements, or legal attribution.
+9. Claim authorship, ownership, or original development of Bavar AI or its proprietary components without authorization.
+10. Publish modified or copied versions in a manner that falsely implies official affiliation with the original project.
+
+These restrictions apply to all protected materials, regardless of whether they are obtained from the official website, application packages, public repository, screenshots, archives, or other sources.
+
+## 4. Public Repository Permissions
+
+The public GitHub repository is provided for informational and community purposes.
+
+Unless otherwise specified, users may:
+
+- View publicly available documentation.
+- Read release notes and changelogs.
+- Download officially published application releases.
+- Submit bug reports and feature requests.
+- Participate in permitted public discussions.
+- Reference the official Bavar AI website and repository links.
+
+These permissions do not authorize copying, modifying, republishing, or redistributing proprietary software or protected materials.
+
+Public availability must not be interpreted as a transfer of ownership or an unrestricted license.
+
+## 5. Third-Party Components
+
+Bavar AI may use third-party libraries, frameworks, services, tools, or other externally licensed components.
+
+Such components remain subject to their respective licenses and ownership rights.
+
+Nothing in this license claims ownership over third-party materials that are not owned by Sobhan Fekrie.
+
+Where applicable, third-party notices and license obligations must be respected independently.
+
+## 6. Trademarks and Brand Protection
+
+The names "Bavar AI", "Bavar", associated logos, and original brand identity materials are protected brand assets to the extent permitted by applicable law.
+
+No permission is granted to:
+
+- Create misleadingly similar official-looking products.
+- Use the Bavar AI identity to impersonate its developer.
+- Suggest sponsorship, endorsement, or official affiliation without authorization.
+- Register confusingly similar names, domains, or identities intended to mislead users.
+
+Nominative references to Bavar AI for legitimate informational, review, or discussion purposes are not automatically prohibited.
+
+## 7. Contributions and Submissions
+
+Submitting a bug report, feature request, suggestion, or discussion does not automatically transfer ownership of the contributor's original work.
+
+Contributors retain their rights in independently created materials, subject to any separately agreed contribution terms.
+
+Submitting information to this repository does not grant permission to access or modify Bavar AI's private source code.
+
+Do not submit confidential information, credentials, private user data, or unauthorized copies of proprietary materials.
+
+## 8. Unauthorized Use and Enforcement
+
+Unauthorized reproduction, distribution, commercial exploitation, impersonation, or other infringement of protected materials may result in appropriate legal action.
+
+The copyright holder reserves the right to:
+
+- Request removal of infringing material.
+- Submit appropriate copyright or platform reports.
+- Seek available remedies under applicable law.
+- Restrict or revoke permissions previously granted, subject to applicable agreements and law.
+
+Nothing in this section creates an automatic finding of infringement or removes any rights and defenses available under applicable law.
+
+## 9. No Transfer of Ownership
+
+This license does not transfer copyright, ownership, intellectual property rights, trademarks, or other proprietary interests to users.
+
+All rights not expressly granted in a separate written authorization remain reserved by their respective owners.
+
+## 10. Disclaimer of Warranty
+
+Bavar AI and its publicly distributed materials are provided on an "AS IS" and "AS AVAILABLE" basis, to the maximum extent permitted by applicable law.
+
+No warranty is provided unless explicitly stated in a separate written agreement.
+
+## 11. Contact and Permission Requests
+
+For licensing inquiries, commercial permissions, redistribution requests, or other intellectual property matters, contact the project owner through the official website:
+
+https://sobhanfekrie.ir
+
+Official Project:
+https://bavarai.sobhanfekrie.ir
+
+GitHub:
+https://github.com/Sobhanfekrie/BAVAR-AI
+
+## 12. Governing Law and Interpretation
+
+This license shall be interpreted and applied subject to applicable copyright, intellectual property, and other relevant laws.
+
+If any provision is determined to be unenforceable, the remaining provisions shall remain effective to the extent permitted by applicable law.
+
+---
+
+# PART II — نسخه فارسی
+
+## ۱. مالکیت و حقوق مالکیت فکری
+
+Bavar AI یک پلتفرم نرم‌افزاری مستقل، اختصاصی و تجاری است که توسط سبحان فکری طراحی، توسعه و مدیریت می‌شود.
+
+تمام اجزای اصیل و اختصاصی Bavar AI، مگر در مواردی که صراحتاً متعلق به اشخاص یا شرکت‌های ثالث معرفی شده باشند، تحت حمایت قوانین مربوط به حق مؤلف، مالکیت فکری و سایر مقررات قابل اعمال قرار دارند.
+
+این حقوق شامل موارد زیر هستند، اما به آن‌ها محدود نمی‌شوند:
+
+- کد منبع نرم‌افزار و پیاده‌سازی بک‌اند.
+- کدهای فرانت‌اند و اجزای رابط کاربری.
+- معماری نرم‌افزار و روش‌های اختصاصی پیاده‌سازی.
+- طراحی‌ها، چیدمان‌ها، گرافیک‌ها و عناصر بصری اصیل.
+- نام، لوگو، هویت بصری و دارایی‌های برند.
+- مستندات اختصاصی و مطالب فنی.
+- الگوریتم‌ها، گردش‌کارها و منطق اختصاصی برنامه.
+- پیاده‌سازی نسخه‌های دسکتاپ و موبایل.
+- ساختارهای اختصاصی پایگاه داده و تنظیمات مرتبط با نرم‌افزار.
+- اجزای اختصاصی وب‌سایت و سایر دارایی‌های نرم‌افزاری.
+
+نبودن اعلان حق نشر در یک فایل به معنای اعطای مجوز استفاده، تکثیر، انتشار یا تغییر آن نیست.
+
+## ۲. وضعیت مالکیت و متن‌باز نبودن
+
+پروژه Bavar AI به‌صورت کاملاً CLOSED-SOURCE توسعه داده می‌شود.
+
+عمومی بودن مخزن GitHub به هیچ عنوان به معنای متن‌باز بودن نرم‌افزار Bavar AI نیست.
+
+مخزن عمومی صرفاً با اهداف زیر در دسترس قرار گرفته است:
+
+- انتشار مستندات عمومی.
+- اطلاع‌رسانی درباره به‌روزرسانی‌ها.
+- معرفی نسخه‌های منتشرشده.
+- ارائه اطلاعات نسخه‌ها و تغییرات.
+- دریافت گزارش مشکلات و پیشنهادها.
+- ارتباط با جامعه کاربران.
+
+دسترسی عمومی به این مخزن هیچ حقی برای مشاهده، دریافت، استفاده یا تغییر کدهای خصوصی، زیرساخت داخلی و پیاده‌سازی اختصاصی Bavar AI ایجاد نمی‌کند.
+
+هیچ مجوز متن‌بازی به‌صورت صریح یا ضمنی اعطا نشده است.
+
+## ۳. فعالیت‌های ممنوع
+
+بدون دریافت اجازه کتبی و صریح از مالک حقوق اثر، انجام فعالیت‌های زیر مجاز نیست:
+
+۱. کپی‌برداری، تکثیر یا بازنشر نرم‌افزار اختصاصی Bavar AI یا اجزای محافظت‌شده آن.
+
+۲. فروش، عرضه تجاری، توزیع یا واگذاری نسخه‌های غیرمجاز نرم‌افزار.
+
+۳. تغییر، اقتباس، ترجمه یا تولید آثار مشتق‌شده از اجزای اختصاصی محافظت‌شده.
+
+۴. مهندسی معکوس، دیکامپایل یا جداسازی اجزای نرم‌افزار، مگر در مواردی که محدودیت مربوط طبق قانون قابل اعمال ممنوع یا غیرقابل اجرا باشد.
+
+۵. استخراج، استفاده مجدد یا بازتولید کدها، طراحی‌ها، دارایی‌ها و پیاده‌سازی داخلی اختصاصی.
+
+۶. تغییر نام، برندینگ یا معرفی Bavar AI یا اجزای اختصاصی آن به‌عنوان محصولی متعلق به شخص یا مجموعه‌ای دیگر.
+
+۷. استفاده گمراه‌کننده یا بدون مجوز از نام، لوگو، علائم و هویت بصری Bavar AI.
+
+۸. حذف یا تغییر اعلان‌های حق نشر، مالکیت و انتساب حقوقی.
+
+۹. ادعای مالکیت، توسعه یا تألیف مستقل Bavar AI یا اجزای اختصاصی آن بدون مجوز.
+
+۱۰. انتشار نسخه‌های کپی‌شده یا تغییر‌یافته به شکلی که وابستگی رسمی یا تأیید سازنده اصلی را به‌صورت نادرست القا کند.
+
+این محدودیت‌ها درباره تمام اجزای اختصاصی محافظت‌شده، صرف‌نظر از محل دریافت آن‌ها، از جمله وب‌سایت رسمی، بسته‌های نصب، مخزن عمومی، تصاویر، آرشیوها و سایر منابع قابل اعمال است.
+
+## ۴. مجوزهای مربوط به مخزن عمومی
+
+مخزن عمومی GitHub با هدف اطلاع‌رسانی، مستندسازی و ارتباط با جامعه کاربران ایجاد شده است.
+
+کاربران می‌توانند، مگر در مواردی که شرایط جداگانه‌ای اعلام شده باشد:
+
+- مستندات عمومی را مشاهده کنند.
+- تاریخچه تغییرات و یادداشت‌های انتشار را مطالعه کنند.
+- نسخه‌های رسمی منتشرشده را دریافت کنند.
+- گزارش خطا ثبت کنند.
+- پیشنهاد قابلیت جدید ارائه دهند.
+- در بحث‌های عمومی مجاز مشارکت کنند.
+- به وب‌سایت و منابع رسمی Bavar AI ارجاع دهند.
+
+این دسترسی‌ها هیچ مجوزی برای کپی‌برداری، تغییر، بازنشر یا توزیع مجدد نرم‌افزار اختصاصی و دارایی‌های محافظت‌شده ایجاد نمی‌کنند.
+
+عمومی بودن اطلاعات به معنای انتقال مالکیت یا اعطای حق استفاده نامحدود نیست.
+
+## ۵. اجزای متعلق به اشخاص ثالث
+
+Bavar AI ممکن است از کتابخانه‌ها، چارچوب‌ها، سرویس‌ها، ابزارها و سایر اجزای متعلق به توسعه‌دهندگان یا مجموعه‌های ثالث استفاده کند.
+
+هر یک از این اجزا تابع مجوزها و حقوق مالکیت مستقل خود هستند.
+
+این مجوز به هیچ عنوان ادعای مالکیت نسبت به اجزایی که متعلق به سبحان فکری نیستند، ایجاد نمی‌کند.
+
+رعایت شرایط مجوزهای اشخاص ثالث در موارد قابل اعمال الزامی است.
+
+## ۶. حفاظت از برند و هویت بصری
+
+نام‌های «Bavar AI» و «Bavar» و همچنین لوگوها و عناصر اختصاصی هویت بصری این پروژه، تا حدودی که قوانین قابل اعمال حمایت می‌کنند، از دارایی‌های برند محسوب می‌شوند.
+
+هیچ مجوزی برای موارد زیر اعطا نمی‌شود:
+
+- تولید محصولاتی با ظاهر رسمی و گمراه‌کننده.
+- استفاده از هویت Bavar AI برای جعل هویت توسعه‌دهنده.
+- القای حمایت، تأیید یا وابستگی رسمی بدون مجوز.
+- ثبت نام‌ها، دامنه‌ها یا هویت‌های مشابه با هدف گمراه کردن کاربران.
+
+اشاره توصیفی، نقد، بررسی یا معرفی مشروع Bavar AI به‌خودی‌خود ممنوع نیست.
+
+## ۷. مشارکت‌ها و پیشنهادهای کاربران
+
+ارسال گزارش خطا، پیشنهاد قابلیت، نظر یا مشارکت در مخزن به‌خودی‌خود موجب انتقال مالکیت حقوق اثر ارسال‌کننده نمی‌شود.
+
+مشارکت‌کنندگان حقوق خود نسبت به آثار مستقلاً ایجادشده را حفظ می‌کنند، مگر اینکه توافق جداگانه‌ای درباره آن‌ها منعقد شده باشد.
+
+ارسال اطلاعات به این مخزن هیچ حقی برای دسترسی یا تغییر کد منبع خصوصی Bavar AI ایجاد نمی‌کند.
+
+از ارسال اطلاعات محرمانه، رمزهای عبور، کلیدهای API، داده‌های خصوصی کاربران یا نسخه‌های غیرمجاز اجزای اختصاصی خودداری کنید.
+
+## ۸. استفاده غیرمجاز و پیگیری حقوقی
+
+تکثیر، انتشار، بهره‌برداری تجاری، جعل هویت یا سایر موارد نقض حقوق مربوط به اجزای محافظت‌شده ممکن است موجب پیگیری از طریق مراجع قانونی ذی‌صلاح شود.
+
+مالک حقوق اثر حق دارد، در حدود قوانین قابل اعمال:
+
+- درخواست حذف محتوای ناقض حقوق را ارائه کند.
+- گزارش‌های رسمی نقض حق نشر ثبت کند.
+- از راهکارهای قانونی موجود استفاده کند.
+- مجوزهای اعطاشده قبلی را در حدود توافق‌ها و قوانین مربوط محدود یا لغو کند.
+
+این بند به معنای اثبات خودکار وقوع تخلف یا سلب حقوق دفاعی اشخاص نیست.
+
+## ۹. عدم انتقال مالکیت
+
+این مجوز هیچ‌گونه حق مالکیت، حق نشر، مالکیت فکری، علامت تجاری یا سایر حقوق اختصاصی را به کاربران منتقل نمی‌کند.
+
+تمام حقوقی که صراحتاً در یک مجوز کتبی جداگانه اعطا نشده‌اند، برای مالک مربوط محفوظ خواهند بود.
+
+## ۱۰. سلب ضمانت
+
+Bavar AI و محتوای عمومی منتشرشده آن، تا حداکثر میزان مجاز طبق قوانین مربوط، به همان شکل موجود و بر اساس دسترس‌پذیری ارائه می‌شوند.
+
+هیچ ضمانتی اعطا نمی‌شود، مگر آنکه در توافق‌نامه‌ای جداگانه به‌صراحت ذکر شده باشد.
+
+## ۱۱. تماس و درخواست مجوز
+
+برای دریافت مجوز استفاده تجاری، درخواست توزیع، همکاری، استفاده از دارایی‌های اختصاصی یا سایر موضوعات مرتبط با مالکیت فکری، از طریق وب‌سایت رسمی با توسعه‌دهنده تماس بگیرید:
+
+https://sobhanfekrie.ir
+
+وب‌سایت رسمی Bavar AI:
+
+https://bavarai.sobhanfekrie.ir
+
+مخزن رسمی GitHub:
+
+https://github.com/Sobhanfekrie/BAVAR-AI
+
+## ۱۲. قوانین حاکم و تفسیر
+
+این مجوز بر اساس قوانین قابل اعمال در زمینه حق نشر، مالکیت فکری و سایر مقررات مرتبط تفسیر و اجرا می‌شود.
+
+در صورت غیرقابل اجرا تشخیص داده شدن هر یک از مفاد این مجوز، سایر مفاد تا حد مجاز قانونی همچنان معتبر خواهند بود.
+
+---
+
+# FINAL NOTICE
+
+**Bavar AI is CLOSED-SOURCE.**
+
+**Bavar AI متن‌باز نیست.**
+
+Public documentation does not grant software redistribution rights.
+
+انتشار عمومی مستندات به معنای اعطای حق کپی‌برداری یا توزیع نرم‌افزار نیست.
+
+**Copyright © 2026 Sobhan Fekrie. All Rights Reserved.**
+
+**تمامی حقوق محفوظ است.**
