@@ -1,0 +1,48 @@
+name: Feature Request
+description: Suggest an improvement or new capability for Bavar AI.
+title: "[Feature]: "
+labels: ["enhancement", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Feature ideas help shape the public roadmap. Not all requests can be implemented.
+  - type: textarea
+    id: feature
+    attributes:
+      label: Feature description
+      description: What would you like Bavar AI to support?
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem it solves
+      description: What user need or friction does this address?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: How might this work from a user perspective?
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional context
+      description: Examples, references, or constraints (optional).
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Chat / models
+        - Web search / tools
+        - Desktop app
+        - Mobile app
+        - Developers platform
+        - Shop / billing
+        - Accessibility / UX
+        - Other
+    validations:
+      required: true

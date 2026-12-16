@@ -1,0 +1,80 @@
+name: Bug Report
+description: Report a problem with Bavar AI (web, desktop, or related public services).
+title: "[Bug]: "
+labels: ["bug", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping improve Bavar AI.
+
+        **Security warning:** Never submit passwords, API keys, session tokens, personal identity documents, private chat content, or payment details.
+  - type: input
+    id: summary
+    attributes:
+      label: Bug summary
+      description: One-line description of the issue.
+      placeholder: Example — Chat input does not send on mobile Safari
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: What happened? Where did you see it?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Numbered steps that reliably reproduce the bug.
+      placeholder: |
+        1. Go to …
+        2. Click …
+        3. Observe …
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+    validations:
+      required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      multiple: true
+      options:
+        - Web (desktop browser)
+        - Web (mobile browser)
+        - Android app
+        - Windows desktop app
+        - Other / unsure
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version / page
+      description: App version, browser, or page URL if known.
+      placeholder: e.g. Chrome 120 · Windows 11 · bavarai.sobhanfekrie.ir/chat.html
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Screenshots or logs
+      description: Optional. Redact personal data before uploading.
+  - type: checkboxes
+    id: safety
+    attributes:
+      label: Confirmation
+      options:
+        - label: I have not included passwords, API keys, private messages, or personal sensitive data.
+          required: true
