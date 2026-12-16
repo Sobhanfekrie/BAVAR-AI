@@ -3,8 +3,8 @@
 </p>
 
 <p align="center">
-  <a href="./README.md"><img alt="English" src="https://img.shields.io/badge/Lang-English-4f46e5?style=for-the-badge"></a>
-  <a href="./README.fa.md"><img alt="Persian" src="https://img.shields.io/badge/زبان-فارسی-c41e3a?style=for-the-badge"></a>
+  <a href="./README.md"><img alt="English" src="https://img.shields.io/badge/LANG-EN-4f46e5?style=for-the-badge"></a>
+  <a href="./README.fa.md"><img alt="Persian" src="https://img.shields.io/badge/LANG-FA-c41e3a?style=for-the-badge"></a>
 </p>
 
 <h1 align="center">Bavar AI</h1>
@@ -23,7 +23,7 @@
 <p align="center">
   <a href="https://bavarai.sobhanfekrie.ir">Web Platform</a> ·
   <a href="https://bavarai.sobhanfekrie.ir/app.html">Desktop &amp; Mobile Apps</a> ·
-  <a href="https://t.me/Bavarai">Telegram</a> ·
+  <a href="https://t.me/Bavaarai">Telegram</a> ·
   <a href="./SECURITY.md">Security</a> ·
   <a href="./ROADMAP.md">Roadmap</a>
 </p>
@@ -57,7 +57,7 @@ This GitHub repository is the **official public home** for:
 | Developers workspace | [https://bavarai.sobhanfekrie.ir/developers](https://bavarai.sobhanfekrie.ir/developers) |
 | Shop | [https://bavarai.sobhanfekrie.ir/shop](https://bavarai.sobhanfekrie.ir/shop) |
 | Developer website | [https://sobhanfekrie.ir](https://sobhanfekrie.ir) |
-| Community | [https://t.me/Bavarai](https://t.me/Bavarai) |
+| Community | [https://t.me/Bavaarai](https://t.me/Bavaarai) |
 | Support | [https://t.me/Bavarsupport](https://t.me/Bavarsupport) |
 
 ---
@@ -139,19 +139,6 @@ This keeps users safer and protects the proprietary product.
 
 ---
 
-## Screenshots & preview
-
-Place genuine product screenshots in:
-
-```text
-assets/screenshots/
-```
-
-Only real captures from the official product should be added.  
-Do not commit mockups presented as live UI.
-
----
-
 ## Roadmap
 
 See **[ROADMAP.md](./ROADMAP.md)** for:
@@ -207,7 +194,7 @@ Open a GitHub Issue with the **Feature Request** template.
 | Channel | Link |
 |---------|------|
 | Website | [bavarai.sobhanfekrie.ir](https://bavarai.sobhanfekrie.ir) |
-| Telegram community | [t.me/Bavarai](https://t.me/Bavarai) |
+| Telegram community | [t.me/Bavaarai](https://t.me/Bavaarai) |
 | Support | [t.me/Bavarsupport](https://t.me/Bavarsupport) |
 | Developer | [sobhanfekrie.ir](https://sobhanfekrie.ir) |
 

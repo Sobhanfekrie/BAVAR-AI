@@ -3,8 +3,8 @@
 </p>
 
 <p align="center">
-  <a href="./README.md"><img alt="English" src="https://img.shields.io/badge/Lang-English-4f46e5?style=for-the-badge"></a>
-  <a href="./README.fa.md"><img alt="Persian" src="https://img.shields.io/badge/زبان-فارسی-c41e3a?style=for-the-badge"></a>
+  <a href="./README.md"><img alt="English" src="https://img.shields.io/badge/LANG-EN-4f46e5?style=for-the-badge"></a>
+  <a href="./README.fa.md"><img alt="Persian" src="https://img.shields.io/badge/LANG-FA-c41e3a?style=for-the-badge"></a>
 </p>
 
 <h1 align="center">Bavar AI</h1>
@@ -23,7 +23,7 @@
 <p align="center">
   <a href="https://bavarai.sobhanfekrie.ir">پلتفرم وب</a> ·
   <a href="https://bavarai.sobhanfekrie.ir/app.html">اپلیکیشن دسکتاپ و موبایل</a> ·
-  <a href="https://t.me/Bavarai">تلگرام</a> ·
+  <a href="https://t.me/Bavaarai">تلگرام</a> ·
   <a href="./SECURITY.md">امنیت</a> ·
   <a href="./ROADMAP.md">نقشه راه</a>
 </p>
@@ -57,7 +57,7 @@
 | فضای Developers | [https://bavarai.sobhanfekrie.ir/developers](https://bavarai.sobhanfekrie.ir/developers) |
 | فروشگاه | [https://bavarai.sobhanfekrie.ir/shop](https://bavarai.sobhanfekrie.ir/shop) |
 | وب‌سایت توسعه‌دهنده | [https://sobhanfekrie.ir](https://sobhanfekrie.ir) |
-| جامعه | [https://t.me/Bavarai](https://t.me/Bavarai) |
+| جامعه | [https://t.me/Bavaarai](https://t.me/Bavaarai) |
 | پشتیبانی | [https://t.me/Bavarsupport](https://t.me/Bavarsupport) |
 
 ---
@@ -139,19 +139,6 @@ Bavar AI به‌صورت یک محصول وب مدرن همراه با کلای�
 
 ---
 
-## تصاویر و پیش‌نمایش
-
-اسکرین‌شات‌های واقعی محصول را در مسیر زیر قرار دهید:
-
-```text
-assets/screenshots/
-```
-
-فقط تصاویر واقعی از محصول رسمی.  
-از ارائه ماکاپ به‌عنوان رابط واقعی خودداری کنید.
-
----
-
 ## نقشه راه
 
 برای جزئیات به **[ROADMAP.md](./ROADMAP.md)** مراجعه کنید:
@@ -207,7 +194,7 @@ Issue با قالب **Feature Request** باز کنید.
 | کانال | لینک |
 |---------|------|
 | وب‌سایت | [bavarai.sobhanfekrie.ir](https://bavarai.sobhanfekrie.ir) |
-| جامعه تلگرام | [t.me/Bavarai](https://t.me/Bavarai) |
+| جامعه تلگرام | [t.me/Bavaarai](https://t.me/Bavaarai) |
 | پشتیبانی | [t.me/Bavarsupport](https://t.me/Bavarsupport) |
 | توسعه‌دهنده | [sobhanfekrie.ir](https://sobhanfekrie.ir) |
 
